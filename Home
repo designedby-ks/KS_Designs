@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BrightVision Lighting Design</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f4f4;}
+header{background:#222;color:white;padding:20px;text-align:center;}
+nav{background:#444;padding:10px;text-align:center;}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold;}
+section{padding:40px;text-align:center;}
+footer{background:#222;color:white;text-align:center;padding:10px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>BrightVision Lighting Design</h1>
+<p>Professional Lighting Design for Homes & Businesses</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome</h2>
+<p>We create beautiful lighting designs that transform spaces.</p>
+<p>From modern homes to commercial buildings, our lighting solutions combine style, efficiency, and innovation.</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+<p>• Custom Lighting Design</p>
+<p>• Architectural Lighting</p>
+<p>• LED Installations</p>
+<p>• Interior & Exterior Lighting</p>
+</section>
+
+<footer>
+<p>© 2026 BrightVision Lighting Design</p>
+</footer>
+
+</body>
+</html>
